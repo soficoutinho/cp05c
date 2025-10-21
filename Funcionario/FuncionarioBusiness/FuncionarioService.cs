@@ -2,7 +2,7 @@
 using CandidatosData;
 
 namespace CandidatosBusiness;
-public class CandidatoService(ApplicationDbContext context) : ICandidatoService
+public class FuncionarioService(ApplicationDbContext context) : IFuncionarioService
 {
     private readonly ApplicationDbContext _context = context;
 

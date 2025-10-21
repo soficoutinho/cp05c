@@ -2,7 +2,8 @@
 
 namespace CandidatosBusiness
 {
-    public interface ICandidatoService
+
+    public interface IClienteService
     {
         List<CandidatoModel> ListarTodos();
         CandidatoModel? ObterPorId(string id);

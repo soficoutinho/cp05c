@@ -1,4 +1,5 @@
-﻿using CandidatosModel;
+﻿using CLienteModel;
+using FuncionarioModel;
 using Microsoft.EntityFrameworkCore;
 
 namespace CandidatosData
